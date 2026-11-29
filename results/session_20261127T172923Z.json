@@ -1,0 +1,182 @@
+{
+ "session_id": "20261127T172923Z",
+ "config": {
+  "num_clients": 5,
+  "epochs": 1,
+  "batch_size": 256,
+  "lr": 0.001,
+  "aggregation_method": "limen",
+  "rounds": 1,
+  "alpha": 0.5,
+  "seed": 42,
+  "target": "label",
+  "sample_cap": 4096,
+  "num_malicious": 1,
+  "trim_ratio": 0.2,
+  "tau_factor": 0.5,
+  "rho": 1.5,
+  "fedprox_mu": 0.01
+ },
+ "rounds_completed": 2,
+ "partition_sizes": [
+  53316,
+  29102,
+  68146,
+  12142,
+  12635
+ ],
+ "class_names": [
+  "normal",
+  "attack"
+ ],
+ "history": [
+  {
+   "round": 1,
+   "aggregation": "limen",
+   "client_metrics": [
+    {
+     "client": 0,
+     "loss": 0.5295603349804878,
+     "accuracy": 0.916015625,
+     "n_samples": 4096
+    },
+    {
+     "client": 1,
+     "loss": 0.6147304885089397,
+     "accuracy": 0.75244140625,
+     "n_samples": 4096
+    },
+    {
+     "client": 2,
+     "loss": 0.621497955173254,
+     "accuracy": 0.740478515625,
+     "n_samples": 4096
+    },
+    {
+     "client": 3,
+     "loss": 0.5973206982016563,
+     "accuracy": 0.75732421875,
+     "n_samples": 4096
+    },
+    {
+     "client": 4,
+     "loss": 0.4969565775245428,
+     "accuracy": 0.96240234375,
+     "n_samples": 4096
+    }
+   ],
+   "global_metrics": {
+    "loss": 0.6070115063886963,
+    "accuracy": 0.6635451586260507,
+    "macro_f1": 0.5839080949566442,
+    "per_class_recall": {
+     "normal": 0.25151351351351353,
+     "attack": 0.9998455836936381
+    }
+   },
+   "weights": [
+    0.3022526557409998,
+    0.1654564130283887,
+    0.3885023164091268,
+    0.07044268655319005,
+    0.07334592826829457
+   ],
+   "limen": {
+    "tau": [
+     0.003724873514932375,
+     0.0
+    ],
+    "slacks": [
+     1.7929033064771141e-06,
+     2.6893296075324036e-20
+    ],
+    "fedavg_damage": [
+     0.00744974702986475,
+     -0.007449752608066424
+    ],
+    "projection_scales": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.906303506110137
+    ],
+    "solver_success": true
+   }
+  },
+  {
+   "round": 2,
+   "aggregation": "limen",
+   "client_metrics": [
+    {
+     "client": 0,
+     "loss": 0.20514879166148603,
+     "accuracy": 0.990966796875,
+     "n_samples": 4096
+    },
+    {
+     "client": 1,
+     "loss": 0.41031359136104584,
+     "accuracy": 0.830322265625,
+     "n_samples": 4096
+    },
+    {
+     "client": 2,
+     "loss": 0.432362399995327,
+     "accuracy": 0.8251953125,
+     "n_samples": 4096
+    },
+    {
+     "client": 3,
+     "loss": 0.5018931049853563,
+     "accuracy": 0.786865234375,
+     "n_samples": 4096
+    },
+    {
+     "client": 4,
+     "loss": 0.47467188350856304,
+     "accuracy": 0.821044921875,
+     "n_samples": 4096
+    }
+   ],
+   "global_metrics": {
+    "loss": 0.5891294047082241,
+    "accuracy": 0.7286352815430209,
+    "macro_f1": 0.6855957076091965,
+    "per_class_recall": {
+     "normal": 0.399027027027027,
+     "attack": 0.9976616959322333
+    }
+   },
+   "weights": [
+    0.3024318406725975,
+    0.16579517311042277,
+    0.38857049230839313,
+    0.06999288791119948,
+    0.07320960599738718
+   ],
+   "limen": {
+    "tau": [
+     0.0029419335298989492,
+     0.0
+    ],
+    "slacks": [
+     1.56449681349503e-06,
+     4.947995900945199e-18
+    ],
+    "fedavg_damage": [
+     0.0058838670597978985,
+     -0.005883875027041581
+    ],
+    "projection_scales": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.924511149154176
+    ],
+    "solver_success": true
+   }
+  }
+ ]
+}

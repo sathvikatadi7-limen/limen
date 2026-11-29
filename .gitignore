@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Secrets
+.env
+
+# Temporary files
+*.tmp
+# Large datasets and archives
+data/Edge_IIoTset/edge_iiotset_merged.parquet
+data/UNSW_NB15/cache/*.npz
+PAPERS/PAPERS/all paper.zip
+
+# Large datasets and generated files
+*.npz
+*.parquet
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env

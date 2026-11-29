@@ -1,0 +1,467 @@
+{
+ "session_id": "20261128T082148Z",
+ "config": {
+  "num_clients": 10,
+  "epochs": 8,
+  "batch_size": 263,
+  "lr": 2.001,
+  "aggregation_method": "krum",
+  "rounds": 5,
+  "alpha": 1.5,
+  "seed": 42,
+  "target": "attack_cat",
+  "sample_cap": 4096,
+  "num_malicious": 1,
+  "trim_ratio": 0.2,
+  "tau_factor": 0.5,
+  "rho": 1.5,
+  "fedprox_mu": 0.01
+ },
+ "rounds_completed": 5,
+ "partition_sizes": [
+  17843,
+  18211,
+  22070,
+  20404,
+  22154,
+  18254,
+  12522,
+  17093,
+  13916,
+  12874
+ ],
+ "class_names": [
+  "Analysis",
+  "Backdoor",
+  "DoS",
+  "Exploits",
+  "Fuzzers",
+  "Generic",
+  "Normal",
+  "Reconnaissance",
+  "Shellcode",
+  "Worms"
+ ],
+ "history": [
+  {
+   "round": 1,
+   "aggregation": "krum",
+   "client_metrics": [
+    {
+     "client": 0,
+     "loss": 5.148603971814737,
+     "accuracy": 0.73388671875,
+     "n_samples": 4096
+    },
+    {
+     "client": 1,
+     "loss": 11.53926171734929,
+     "accuracy": 0.5234375,
+     "n_samples": 4096
+    },
+    {
+     "client": 2,
+     "loss": 9.872211585985497,
+     "accuracy": 0.62841796875,
+     "n_samples": 4096
+    },
+    {
+     "client": 3,
+     "loss": 11.54953578999266,
+     "accuracy": 0.376220703125,
+     "n_samples": 4096
+    },
+    {
+     "client": 4,
+     "loss": 7.363694321596995,
+     "accuracy": 0.70458984375,
+     "n_samples": 4096
+    },
+    {
+     "client": 5,
+     "loss": 15.943492511054501,
+     "accuracy": 0.534912109375,
+     "n_samples": 4096
+    },
+    {
+     "client": 6,
+     "loss": 14.949962774990126,
+     "accuracy": 0.446044921875,
+     "n_samples": 4096
+    },
+    {
+     "client": 7,
+     "loss": 12.262809043284506,
+     "accuracy": 0.405029296875,
+     "n_samples": 4096
+    },
+    {
+     "client": 8,
+     "loss": 8.90743207745254,
+     "accuracy": 0.4560546875,
+     "n_samples": 4096
+    },
+    {
+     "client": 9,
+     "loss": 17.65798634639941,
+     "accuracy": 0.325439453125,
+     "n_samples": 4096
+    }
+   ],
+   "global_metrics": {
+    "loss": 10.465852885044033,
+    "accuracy": 0.5744910848758684,
+    "macro_f1": 0.1837700350088383,
+    "per_class_recall": {
+     "Analysis": 0.0,
+     "Backdoor": 0.0,
+     "DoS": 0.6869650281242358,
+     "Exploits": 0.026859504132231406,
+     "Fuzzers": 0.009567799406136588,
+     "Generic": 0.6724603889566001,
+     "Normal": 0.8498108108108108,
+     "Reconnaissance": 0.0,
+     "Shellcode": 0.0,
+     "Worms": 0.0
+    }
+   },
+   "weights": null
+  },
+  {
+   "round": 2,
+   "aggregation": "krum",
+   "client_metrics": [
+    {
+     "client": 0,
+     "loss": 9.323950393940322,
+     "accuracy": 0.71923828125,
+     "n_samples": 4096
+    },
+    {
+     "client": 1,
+     "loss": 13.071125864284113,
+     "accuracy": 0.580078125,
+     "n_samples": 4096
+    },
+    {
+     "client": 2,
+     "loss": 26.63025138247758,
+     "accuracy": 0.54541015625,
+     "n_samples": 4096
+    },
+    {
+     "client": 3,
+     "loss": 17.183554102899507,
+     "accuracy": 0.391845703125,
+     "n_samples": 4096
+    },
+    {
+     "client": 4,
+     "loss": 6.92567853431683,
+     "accuracy": 0.76904296875,
+     "n_samples": 4096
+    },
+    {
+     "client": 5,
+     "loss": 16.595582268200815,
+     "accuracy": 0.494140625,
+     "n_samples": 4096
+    },
+    {
+     "client": 6,
+     "loss": 12.185675582149997,
+     "accuracy": 0.500244140625,
+     "n_samples": 4096
+    },
+    {
+     "client": 7,
+     "loss": 14.728026578202844,
+     "accuracy": 0.400390625,
+     "n_samples": 4096
+    },
+    {
+     "client": 8,
+     "loss": 18.86944509483874,
+     "accuracy": 0.343505859375,
+     "n_samples": 4096
+    },
+    {
+     "client": 9,
+     "loss": 14.820103812264279,
+     "accuracy": 0.38916015625,
+     "n_samples": 4096
+    }
+   ],
+   "global_metrics": {
+    "loss": 13.544645963579029,
+    "accuracy": 0.6141597434776271,
+    "macro_f1": 0.15122230386829666,
+    "per_class_recall": {
+     "Analysis": 0.0,
+     "Backdoor": 0.0,
+     "DoS": 0.006847640009782343,
+     "Exploits": 0.026410348544735895,
+     "Fuzzers": 0.0,
+     "Generic": 0.9702188543267447,
+     "Normal": 0.8630810810810811,
+     "Reconnaissance": 0.0,
+     "Shellcode": 0.0,
+     "Worms": 0.0
+    }
+   },
+   "weights": null
+  },
+  {
+   "round": 3,
+   "aggregation": "krum",
+   "client_metrics": [
+    {
+     "client": 0,
+     "loss": 10.413148817722686,
+     "accuracy": 0.619873046875,
+     "n_samples": 4096
+    },
+    {
+     "client": 1,
+     "loss": 12.467777211684734,
+     "accuracy": 0.5869140625,
+     "n_samples": 4096
+    },
+    {
+     "client": 2,
+     "loss": 7.0439534147735685,
+     "accuracy": 0.645751953125,
+     "n_samples": 4096
+    },
+    {
+     "client": 3,
+     "loss": 15.815507724415511,
+     "accuracy": 0.380859375,
+     "n_samples": 4096
+    },
+    {
+     "client": 4,
+     "loss": 8.85372984863352,
+     "accuracy": 0.586181640625,
+     "n_samples": 4096
+    },
+    {
+     "client": 5,
+     "loss": 23.352784703020006,
+     "accuracy": 0.4716796875,
+     "n_samples": 4096
+    },
+    {
+     "client": 6,
+     "loss": 15.093145330436528,
+     "accuracy": 0.394775390625,
+     "n_samples": 4096
+    },
+    {
+     "client": 7,
+     "loss": 23.508201519958675,
+     "accuracy": 0.329345703125,
+     "n_samples": 4096
+    },
+    {
+     "client": 8,
+     "loss": 18.346700492780656,
+     "accuracy": 0.315673828125,
+     "n_samples": 4096
+    },
+    {
+     "client": 9,
+     "loss": 19.818801406305283,
+     "accuracy": 0.357177734375,
+     "n_samples": 4096
+    }
+   ],
+   "global_metrics": {
+    "loss": 23.727875021255404,
+    "accuracy": 0.11449982995676043,
+    "macro_f1": 0.04548752632879464,
+    "per_class_recall": {
+     "Analysis": 0.0,
+     "Backdoor": 0.0,
+     "DoS": 0.0,
+     "Exploits": 0.0,
+     "Fuzzers": 0.43434510062685583,
+     "Generic": 0.0,
+     "Normal": 0.14124324324324325,
+     "Reconnaissance": 0.448512585812357,
+     "Shellcode": 0.0,
+     "Worms": 0.0
+    }
+   },
+   "weights": null
+  },
+  {
+   "round": 4,
+   "aggregation": "krum",
+   "client_metrics": [
+    {
+     "client": 0,
+     "loss": 7.7499078180408105,
+     "accuracy": 0.651611328125,
+     "n_samples": 4096
+    },
+    {
+     "client": 1,
+     "loss": 12.738597804913297,
+     "accuracy": 0.548828125,
+     "n_samples": 4096
+    },
+    {
+     "client": 2,
+     "loss": 12.588901789742522,
+     "accuracy": 0.503662109375,
+     "n_samples": 4096
+    },
+    {
+     "client": 3,
+     "loss": 12.80008521862328,
+     "accuracy": 0.445556640625,
+     "n_samples": 4096
+    },
+    {
+     "client": 4,
+     "loss": 13.418792313197628,
+     "accuracy": 0.5791015625,
+     "n_samples": 4096
+    },
+    {
+     "client": 5,
+     "loss": 19.449554694117978,
+     "accuracy": 0.462158203125,
+     "n_samples": 4096
+    },
+    {
+     "client": 6,
+     "loss": 13.05005035805516,
+     "accuracy": 0.429931640625,
+     "n_samples": 4096
+    },
+    {
+     "client": 7,
+     "loss": 12.148333649733104,
+     "accuracy": 0.34375,
+     "n_samples": 4096
+    },
+    {
+     "client": 8,
+     "loss": 17.534835996106267,
+     "accuracy": 0.3642578125,
+     "n_samples": 4096
+    },
+    {
+     "client": 9,
+     "loss": 19.890504125971347,
+     "accuracy": 0.326904296875,
+     "n_samples": 4096
+    }
+   ],
+   "global_metrics": {
+    "loss": 19.604503076150525,
+    "accuracy": 0.16354515862605062,
+    "macro_f1": 0.048159285821499545,
+    "per_class_recall": {
+     "Analysis": 0.0,
+     "Backdoor": 0.0,
+     "DoS": 0.0,
+     "Exploits": 0.0,
+     "Fuzzers": 0.9962058726492906,
+     "Generic": 0.0,
+     "Normal": 0.2007027027027027,
+     "Reconnaissance": 0.0,
+     "Shellcode": 0.0,
+     "Worms": 0.0
+    }
+   },
+   "weights": null
+  },
+  {
+   "round": 5,
+   "aggregation": "krum",
+   "client_metrics": [
+    {
+     "client": 0,
+     "loss": 9.893809599918313,
+     "accuracy": 0.62060546875,
+     "n_samples": 4096
+    },
+    {
+     "client": 1,
+     "loss": 15.77723353728652,
+     "accuracy": 0.478271484375,
+     "n_samples": 4096
+    },
+    {
+     "client": 2,
+     "loss": 9.085108606377617,
+     "accuracy": 0.592529296875,
+     "n_samples": 4096
+    },
+    {
+     "client": 3,
+     "loss": 11.787163022905588,
+     "accuracy": 0.443603515625,
+     "n_samples": 4096
+    },
+    {
+     "client": 4,
+     "loss": 7.116821602277923,
+     "accuracy": 0.687744140625,
+     "n_samples": 4096
+    },
+    {
+     "client": 5,
+     "loss": 11.204863791354,
+     "accuracy": 0.53515625,
+     "n_samples": 4096
+    },
+    {
+     "client": 6,
+     "loss": 13.951213367050514,
+     "accuracy": 0.415283203125,
+     "n_samples": 4096
+    },
+    {
+     "client": 7,
+     "loss": 13.369751870282926,
+     "accuracy": 0.337646484375,
+     "n_samples": 4096
+    },
+    {
+     "client": 8,
+     "loss": 15.7992019248195,
+     "accuracy": 0.388916015625,
+     "n_samples": 4096
+    },
+    {
+     "client": 9,
+     "loss": 13.239157316507772,
+     "accuracy": 0.409912109375,
+     "n_samples": 4096
+    }
+   ],
+   "global_metrics": {
+    "loss": 23.132224427062756,
+    "accuracy": 0.6116819705582277,
+    "macro_f1": 0.14511178910598838,
+    "per_class_recall": {
+     "Analysis": 0.0,
+     "Backdoor": 0.0,
+     "DoS": 0.004402054292002935,
+     "Exploits": 0.0,
+     "Fuzzers": 0.0,
+     "Generic": 0.9650786921731758,
+     "Normal": 0.8684054054054055,
+     "Reconnaissance": 0.0,
+     "Shellcode": 0.0,
+     "Worms": 0.0
+    }
+   },
+   "weights": null
+  }
+ ]
+}
